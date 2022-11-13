@@ -1,0 +1,1 @@
+Wiki located here: https://divinemc.bxteam.gq/docs
